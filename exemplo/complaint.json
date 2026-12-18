@@ -1,0 +1,10 @@
+{
+ "provider": "Fibra Fictícia",
+ "issue": "slow speed and outages",
+ "contractedMbps": 300,
+ "measuredMbps": 96,
+ "outageHours": 18,
+ "monthlyBill": 119.9,
+ "referenceDate": "2026-12-18",
+ "protocol": "2026-000123"
+}
